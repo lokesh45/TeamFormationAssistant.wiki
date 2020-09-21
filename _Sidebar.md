@@ -3,7 +3,7 @@
 * [Home](https://github.com/lokesh45/TeamFormationAssistant/wiki)
 
 **Project Workflow**
-* [Workflow](https://github.com/lokesh45/TeamFormationAssistant/wiki)
+* [Workflow](https://github.com/lokesh45/TeamFormationAssistant/wiki/Project-Workflow)
 
 **Database Implementation**
 * [Data Model](https://github.com/lokesh45/TeamFormationAssistant/wiki/Data-Model)
