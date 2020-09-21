@@ -29,13 +29,6 @@ assignment.
 Final team assignment will posted on the homepage dashboard. We plan to
 implement the dashboard and form using HTML, CSS, JavaScript
 
-
-
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Steps to run the application.
-
-
 Here are a few screenshots of the project<br>
 <img src="Home.png" />
 <img src="Signup.png" />
