@@ -25,7 +25,9 @@ Running these 3 commands in both the locations, would help update the packages a
 
 ## Available Scripts
 
-In the project directory, you can run:
+
+
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ### `npm start`
 
