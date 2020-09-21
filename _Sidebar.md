@@ -6,7 +6,7 @@
 * [Workflow](https://github.com/lokesh45/TeamFormationAssistant/wiki/Project-Workflow)
 
 **Website Implementation**
-* [Setup Environment to run App](https://github.com/lokesh45/TeamFormationAssistant/wiki/NodeJS-Documentation)
+* [Running WebApp](https://github.com/lokesh45/TeamFormationAssistant/wiki/NodeJS-Documentation)
 
 **Database Implementation**
 * [Data Model](https://github.com/lokesh45/TeamFormationAssistant/wiki/Data-Model)
