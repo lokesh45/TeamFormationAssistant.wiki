@@ -3,16 +3,16 @@
 * [Home](https://github.com/lokesh45/TeamFormationAssistant/wiki)
 
 **Project Workflow**
-* [Home](https://github.com/lokesh45/TeamFormationAssistant/wiki)
+* [Workflow](https://github.com/lokesh45/TeamFormationAssistant/wiki)
 
 **Database Implementation**
-* [Home](https://github.com/lokesh45/TeamFormationAssistant/wiki)
+* [Data Model](https://github.com/lokesh45/TeamFormationAssistant/wiki/Data-Model)
 
 **Algorithm Implementation**
-* [Home](https://github.com/lokesh45/TeamFormationAssistant/wiki)
 
 **Website Implementation**
 
 **Setup ReactJS and NodeJS**
 
-**Setup Python flask**
+**Setup flask**
+* [Setup](https://github.com/lokesh45/TeamFormationAssistant/wiki/Flask-setup)
