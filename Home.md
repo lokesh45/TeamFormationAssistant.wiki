@@ -30,9 +30,9 @@ Final team assignment will posted on the homepage dashboard. We plan to
 implement the dashboard and form using HTML, CSS, JavaScript
 
 Here are a few screenshots of the project<br>
-<img src="Home.png" />
-<img src="Signup.png" />
-<img src="PD.png" />
+![](https://github.com/lokesh45/TeamFormationAssistant/blob/master/ss1.jpeg)
+![](https://github.com/lokesh45/TeamFormationAssistant/blob/master/ss2.jpeg)
+![](https://github.com/lokesh45/TeamFormationAssistant/blob/master/ss3.jpeg)
 
 THANK YOU.
 
