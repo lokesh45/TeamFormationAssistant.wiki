@@ -12,7 +12,7 @@
 
    **(venv) $ pip install -r src/requirements.txt**
 
-5. Run the flask server. Please keep this terminal open as closing it can abruptly close your server.
+5. Run the flask server in the **api** directory. Please keep this terminal open as closing it can abruptly close your server.
 
    **(venv) $ flask run**
 
