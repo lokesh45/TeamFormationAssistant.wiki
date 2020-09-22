@@ -16,3 +16,6 @@
 
 **Mock Data**
 * [Mock Data](https://github.com/lokesh45/TeamFormationAssistant/wiki/Mock-Data)
+
+**Document Dictionary**
+* [Document Dictionary](https://github.com/lokesh45/TeamFormationAssistant/wiki/Document-Dictionary)
