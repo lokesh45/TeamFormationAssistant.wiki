@@ -12,7 +12,7 @@ For Unix-based systems, run<br />
    
 For Windows based systems, run<br />
   **$ python -m venv venv**<br />
-  **$ source venv\Scripts\activate**<br />
+  **$ source venv/Scripts/activate**<br />
    **(venv) $ _**<br /><br />
 
 Install flask and dotenv packages for python.<br />
