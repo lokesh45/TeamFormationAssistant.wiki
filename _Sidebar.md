@@ -13,3 +13,6 @@
 
 **Algorithm Implementation**
 * [Setup Flask](https://github.com/lokesh45/TeamFormationAssistant/wiki/Flask-setup)
+
+** Mock Data
+* [Mock Data](https://github.com/lokesh45/TeamFormationAssistant/wiki/Mock-Data)
