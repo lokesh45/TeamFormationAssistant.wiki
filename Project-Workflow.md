@@ -14,7 +14,7 @@
 
 5. Run the flask server. Please keep this terminal open as closing it can abruptly close your server.
 
-   **(venv) $ flask run **
+   **(venv) $ flask run**
 
 6. Open 2 more different terminals and navigate to the repository. Again, these terminals should not be closed as we need to keep the servers running.
 
