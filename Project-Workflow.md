@@ -8,7 +8,7 @@
 
 4. Install the dependencies from the requirements.txt.
 
-   **(venv) $ pip install -r ../src/to/requirements.txt**
+   **(venv) $ pip install -r ../src/requirements.txt**
 
 
 3. Now we need to run the flask server to trigger the backend python code, residing in src/TeamAssigner.py. 
