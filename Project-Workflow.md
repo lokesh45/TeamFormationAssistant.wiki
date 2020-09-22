@@ -10,7 +10,7 @@
 
 4. Create a virtual environment in the project folder and install the dependencies from the requirements.txt in your virtual environment.
 
-   **(venv) $ pip install -r ../src/requirements.txt**
+   **(venv) $ pip install -r src/requirements.txt**
 
 5. Run the flask server. Please keep this terminal open as closing it can abruptly close your server.
 
